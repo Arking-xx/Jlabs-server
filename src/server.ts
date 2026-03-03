@@ -1,5 +1,6 @@
 import express, {Request, Response} from "express";
 import cors from "cors";
+import { clientAPI } from "./config";
 
 import authRoutes from "./routes/auth.route";
 import ipRoutes from "./routes/ip.route";
@@ -9,7 +10,7 @@ const app = express();
 
 
 app.use(cors({
-    origin: 'http://localhost:5173'
+    origin: clientAPI
 }))
 
 app.use(express.json());

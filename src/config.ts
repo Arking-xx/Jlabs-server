@@ -1,0 +1,1 @@
+export const clientAPI = process.env.CLIENT_API
