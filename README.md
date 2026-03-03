@@ -13,14 +13,12 @@ pnpm install
 ```
 
 ### Tech Stack
-
-1. Tech Stack
-2. Node.js (v22+)
-3. Express
-4. TypeScript
-5. Prisma ORM
-6. PostgreSQL
-7. pnpm (package manager)
+1. Node.js (v22+)
+2. Express
+3. TypeScript
+4. Prisma ORM
+5. PostgreSQL
+6. pnpm (package manager)
 
 
 ### Environment Variables
@@ -41,6 +39,9 @@ pnpm prisma generate
 ```
 pnpm ts-node prisma/seed.ts
 ```
+
+### Adjust the cors depending on your API OR LOCALHOST
+
 ### Running the Server
 For development:
 ```
