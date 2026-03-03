@@ -7,7 +7,9 @@ Before running the project, make sure you have:
 ### Clone the repository
 Create a .env file in the root directory and add your local PostgreSQL connection string:
 ```
-git clone 
+git clone https://github.com/Arking-xx/Jlabs-server.git
+cd Jlabs-server 
+pnpm install
 ```
 
 ### Tech Stack
